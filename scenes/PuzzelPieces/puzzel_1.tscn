@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ckw5su3g07tkl"]
 
 [ext_resource type="Script" uid="uid://ft6ys42mtjik" path="res://scenes/PuzzelPiece.cs" id="1_2h55v"]
+[ext_resource type="PackedScene" uid="uid://d2dyci4felsvl" path="res://scenes/decor/light.tscn" id="2_dj1pd"]
 
 [node name="CSGCombiner3D" type="CSGCombiner3D" unique_id=1609336991]
 use_collision = true
@@ -13,10 +14,22 @@ flip_faces = true
 size = Vector3(18, 3.5, 4)
 
 [node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=338974906]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 1.25, -7)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 1.25, -9)
 use_collision = true
 flip_faces = true
-size = Vector3(4, 3.5, 10)
+size = Vector3(4, 3.5, 14)
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="." unique_id=1228567008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 1.25, -14)
+use_collision = true
+flip_faces = true
+size = Vector3(4, 3.5, 4)
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="." unique_id=310183049]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 1.25, -10)
+use_collision = true
+flip_faces = true
+size = Vector3(4, 3.5, 4)
 
 [node name="CSGBox3D6" type="CSGBox3D" parent="." unique_id=1672972761]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1.25, -10)
@@ -43,16 +56,16 @@ flip_faces = true
 size = Vector3(4, 3.5, 8)
 
 [node name="CSGBox3D10" type="CSGBox3D" parent="." unique_id=653415983]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 1.25, 10)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 1.25, 10)
 use_collision = true
 flip_faces = true
-size = Vector3(10, 3.5, 4)
+size = Vector3(6, 3.5, 4)
 
 [node name="CSGBox3D11" type="CSGBox3D" parent="." unique_id=1858569601]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 1.25, 5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 1.25, 9)
 use_collision = true
 flip_faces = true
-size = Vector3(4, 3.5, 6)
+size = Vector3(4, 3.5, 14)
 
 [node name="CSGBox3D12" type="CSGBox3D" parent="." unique_id=1029511796]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 1.25, -5)
@@ -65,3 +78,21 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 1.25, -10)
 use_collision = true
 flip_faces = true
 size = Vector3(10, 3.5, 4)
+
+[node name="Light" parent="." unique_id=1184473905 instance=ExtResource("2_dj1pd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+
+[node name="Light2" parent="." unique_id=1464098136 instance=ExtResource("2_dj1pd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 3, 0)
+
+[node name="Light3" parent="." unique_id=1579611866 instance=ExtResource("2_dj1pd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -10)
+
+[node name="Light4" parent="." unique_id=237810418 instance=ExtResource("2_dj1pd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 3, -5)
+
+[node name="Light5" parent="." unique_id=1512374331 instance=ExtResource("2_dj1pd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 3, 10)
+
+[node name="Light6" parent="." unique_id=851143169 instance=ExtResource("2_dj1pd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 10)

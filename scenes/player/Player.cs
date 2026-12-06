@@ -5,8 +5,8 @@ using System.Collections.Generic;
 
 public partial class Player : CharacterBody3D
 {
-    public const float Speed = 6.5f;
-    public const float MaxSpeed = 7.6f; // hard ceiling on horizontal air speed
+    public const float Speed = 7.5f;
+    public const float MaxSpeed = 8.6f; // hard ceiling on horizontal air speed
     public const float JumpVelocity = 4.5f;
     public const float Friction = 6.0f;
     public const float AirAccel = 150.0f;
@@ -60,7 +60,7 @@ public partial class Player : CharacterBody3D
         Input.MouseMode = Input.MouseModeEnum.Captured;
 
 
-
+        GlobalScenes.Instance.player = this;
 
     }
     public override void _PhysicsProcess(double delta)

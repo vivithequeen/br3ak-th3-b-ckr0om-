@@ -2,25 +2,10 @@
 
 [ext_resource type="Script" uid="uid://bmevdjr6hw8j4" path="res://scenes/Map.cs" id="1_5hauk"]
 
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_5hauk"]
-sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
-ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
-
-[sub_resource type="Sky" id="Sky_i20g8"]
-sky_material = SubResource("ProceduralSkyMaterial_5hauk")
-
-[sub_resource type="Environment" id="Environment_lajc7"]
-background_mode = 2
-sky = SubResource("Sky_i20g8")
-glow_enabled = true
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i20g8"]
+albedo_color = Color(0.84313726, 0.827451, 0.63529414, 1)
 
 [node name="Map" type="CSGCombiner3D" unique_id=1153481783]
+material_overlay = SubResource("StandardMaterial3D_i20g8")
 use_collision = true
 script = ExtResource("1_5hauk")
-
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=451211676]
-environment = SubResource("Environment_lajc7")
-
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1572430361]
-transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
-shadow_enabled = true

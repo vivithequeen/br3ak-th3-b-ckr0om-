@@ -15,6 +15,12 @@ run/main_scene="uid://bjrsjptes5deh"
 config/features=PackedStringArray("4.7", "C#", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+ImGuiRoot="*uid://dugmpnsxaagba"
+DevTools="*uid://b4bk05dln0btx"
+GlobalScenes="*uid://ctbr4iamoe50n"
+
 [display]
 
 window/stretch/mode="canvas_items"
@@ -26,7 +32,7 @@ project/assembly_name="BR34K 7H3 B@CKR0oM$"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
+enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg", "res://addons/imgui-godot/plugin.cfg")
 
 [input]
 
