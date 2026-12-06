@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dxrsw82c3mv4k"]
+
+[ext_resource type="Script" uid="uid://b360e834d0wph" path="res://GameUi.cs" id="1_ue6oa"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_7xg5k"]
+font_size = 60
+
+[node name="GameUI" type="CanvasLayer" unique_id=447649981]
+script = ExtResource("1_ue6oa")
+
+[node name="timer" type="Label" parent="." unique_id=330833678]
+offset_right = 299.0
+offset_bottom = 176.0
+text = "90:00"
+label_settings = SubResource("LabelSettings_7xg5k")

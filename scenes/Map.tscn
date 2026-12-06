@@ -2,10 +2,5 @@
 
 [ext_resource type="Script" uid="uid://bmevdjr6hw8j4" path="res://scenes/Map.cs" id="1_5hauk"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i20g8"]
-albedo_color = Color(0.84313726, 0.827451, 0.63529414, 1)
-
 [node name="Map" type="CSGCombiner3D" unique_id=1153481783]
-material_overlay = SubResource("StandardMaterial3D_i20g8")
-use_collision = true
 script = ExtResource("1_5hauk")

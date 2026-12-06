@@ -9,7 +9,7 @@ public partial class Map : Node3D
     {
         float start_time = (float)Time.GetTicksMsec();
         string[] pieces = DirAccess.GetFilesAt("res://scenes//PuzzelPieces");
-
+        StandardMaterial3D offWhite = GD.Load<StandardMaterial3D>("res://scenes/objects/OffWhiteYellow.tres");
 
         for (int i = 0; i < size; i++)
         {
@@ -24,14 +24,20 @@ public partial class Map : Node3D
 
                 var rng = new RandomNumberGenerator();
 
-                a.Initialize(new Vector3(i * 32, 0, j * 32), new Vector3(0, rng.RandiRange(0, 4) * (float)Math.PI / 2, 0));
+                a.Initialize(new Vector3(i * 32, 0, j * 32), new Vector3(0, rng.RandiRange(0, 4) * (float)Math.PI / 2, 0), offWhite);
             }
         }
 
         float end_time = (float)Time.GetTicksMsec();
 
-        GD.Print($"Building Map Elapse Time: {(end_time - start_time)/1000}");
+        GD.Print($"Building Map Elapse Time: {(end_time - start_time) / 1000}");
         return true;
+    }
+
+
+    public void Clear(){
+        foreach (Node child in GetChildren())
+            child.QueueFree();
     }
 
 

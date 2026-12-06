@@ -2,12 +2,10 @@
 
 [node name="Light" type="Node3D" unique_id=1184473905]
 
-[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1956418238]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, -0.1, 0)
-shadow_enabled = true
-omni_range = 10.0
-
-[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=2057435159]
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1529788091]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, -0.1, 0)
-shadow_enabled = true
-omni_range = 10.0
+omni_range = 8.0
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=1679370169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, -0.1, 0)
+omni_range = 8.0

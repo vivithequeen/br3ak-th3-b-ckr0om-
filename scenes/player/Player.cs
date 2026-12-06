@@ -40,6 +40,8 @@ public partial class Player : CharacterBody3D
 
     private bool _detachGliding = false;            // true from a fast bhop launch until you next touch ground: air friction stays off so the momentum carries
 
+
+    private bool paused = false;
     // ok like wishspeed and stuff thats how it works yay!
     enum PlayerStates
     {
@@ -60,7 +62,7 @@ public partial class Player : CharacterBody3D
         Input.MouseMode = Input.MouseModeEnum.Captured;
 
 
-        GlobalScenes.Instance.player = this;
+
 
     }
     public override void _PhysicsProcess(double delta)
@@ -268,8 +270,9 @@ public partial class Player : CharacterBody3D
     public override void _Input(InputEvent @event)
     {
         // 🔄 Handle mouse movement for looking around
-        if (@event is InputEventMouseMotion mouseMotion)
+        if (@event is InputEventMouseMotion mouseMotion && !paused)
         {
+
             // Rotate the player body left/right (Yaw)
             RotateY(-mouseMotion.Relative.X * MouseSensitivity);
 
@@ -285,6 +288,7 @@ public partial class Player : CharacterBody3D
         // 🔓 Toggle mouse capture with 'Escape'
         if (@event.IsActionPressed("ui_cancel"))
         {
+            paused = !paused;
             Input.MouseMode = Input.MouseMode == Input.MouseModeEnum.Captured ?
                 Input.MouseModeEnum.Visible : Input.MouseModeEnum.Captured;
         }

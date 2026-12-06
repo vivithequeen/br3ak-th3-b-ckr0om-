@@ -16,9 +16,17 @@ public partial class DevTools : Node
     {
         ImGui.BeginMainMenuBar();
         ImGui.Text($"FPS: {Engine.GetFramesPerSecond()}");
-        if (ImGui.Button($"Start Level")){
+        if (ImGui.Button($"Start Level"))
+        {
             GlobalScenes.Instance.mainScene.CreateLevel();
         }
+        if (ImGui.Button($"End Level"))
+        {
+            GlobalScenes.Instance.mainScene.EndLevel();
+        }
+
+        ImGui.Text($"LevelActive: {GlobalScenes.Instance.mainScene.levelActive} LevelTimer: {GlobalScenes.Instance.mainScene.levelTimer}");
         ImGui.EndMainMenuBar();
+
     }
 }

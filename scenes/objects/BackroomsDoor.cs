@@ -9,6 +9,7 @@ public partial class BackroomsDoor : Node3D
         anim.Play("toggle_door");
     }
     public void CloseDoor(){
-        anim.Play("toggle_door", -1,-1);
+
+        anim.PlayBackwards("toggle_door");
     }
 }
