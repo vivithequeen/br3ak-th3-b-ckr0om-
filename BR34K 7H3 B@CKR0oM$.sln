@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BR34K 7H3 B@CKR0oM$", "BR34K 7H3 B@CKR0oM$.csproj", "{5D4B1813-798C-4F55-B1F3-4D8B4A136221}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	Debug|Any CPU = Debug|Any CPU
+	ExportDebug|Any CPU = ExportDebug|Any CPU
+	ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5D4B1813-798C-4F55-B1F3-4D8B4A136221}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D4B1813-798C-4F55-B1F3-4D8B4A136221}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D4B1813-798C-4F55-B1F3-4D8B4A136221}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{5D4B1813-798C-4F55-B1F3-4D8B4A136221}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{5D4B1813-798C-4F55-B1F3-4D8B4A136221}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{5D4B1813-798C-4F55-B1F3-4D8B4A136221}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal
