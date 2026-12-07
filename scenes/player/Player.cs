@@ -61,6 +61,8 @@ public partial class Player : CharacterBody3D
         _smoothedBobPos = _headBasePos;
         Input.MouseMode = Input.MouseModeEnum.Captured;
 
+        GlobalScenes.Instance.player = this;
+
 
 
 

@@ -1,15 +1,19 @@
 [gd_scene format=3 uid="uid://dxrsw82c3mv4k"]
 
 [ext_resource type="Script" uid="uid://b360e834d0wph" path="res://GameUi.cs" id="1_ue6oa"]
+[ext_resource type="FontFile" uid="uid://d2mkj7lvqydlf" path="res://assets/fonts/Gravewire-Regular.ttf" id="2_oaw30"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_7xg5k"]
+font = ExtResource("2_oaw30")
 font_size = 60
 
 [node name="GameUI" type="CanvasLayer" unique_id=447649981]
 script = ExtResource("1_ue6oa")
 
 [node name="timer" type="Label" parent="." unique_id=330833678]
-offset_right = 299.0
-offset_bottom = 176.0
+offset_left = 16.0
+offset_top = 24.0
+offset_right = 125.0
+offset_bottom = 81.0
 text = "90:00"
 label_settings = SubResource("LabelSettings_7xg5k")

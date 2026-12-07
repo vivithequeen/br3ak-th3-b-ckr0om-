@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cj1tng35dd4op"]
+
+[ext_resource type="Script" uid="uid://c5kimfmg3vkwe" path="res://scenes/entities/BaseEntity.cs" id="1_13j6d"]
+[ext_resource type="Texture2D" uid="uid://b54epmfikxnvi" path="res://assets/textures/darlenewu.png" id="2_8hyo3"]
+
+[node name="BaseEntity" type="CharacterBody3D" unique_id=875248452]
+script = ExtResource("1_13j6d")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1519725850]
+debug_enabled = true
+debug_use_custom = true
+debug_path_custom_color = Color(1, 0, 1, 1)
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=922411737]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+pixel_size = 0.02
+billboard = 2
+texture_filter = 2
+texture = ExtResource("2_8hyo3")

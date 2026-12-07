@@ -9,6 +9,7 @@ public partial class Main : Node3D
     //
     [Export] Map map;
     [Export] BackroomsDoor door;
+    [Export] NavigationRegion3D navReg;
 
 
 
@@ -25,13 +26,21 @@ public partial class Main : Node3D
             levelTimer -= (float)delta;
         }
     }
-    public bool CreateLevel()
+    public async void CreateLevel()
     {
+        float start_time = (float)Time.GetTicksMsec();
         map.CreateMap(3);
+        await ToSignal(GetTree().CreateTimer(0.01), SceneTreeTimer.SignalName.Timeout);
+        navReg.BakeNavigationMesh();
+
+        float end_time = (float)Time.GetTicksMsec();
+
+        GD.Print($"Building Map Elapse Time: {(end_time - start_time) / 1000}");
+
         door.OpenDoor();
         levelActive = true;
         levelTimer = 90;
-        return true;
+
     }
 
     public async void EndLevel()
@@ -40,6 +49,7 @@ public partial class Main : Node3D
 
         await ToSignal(GetTree().CreateTimer(1), SceneTreeTimer.SignalName.Timeout);
         levelActive = false;
+
         map.Clear();
 
     }

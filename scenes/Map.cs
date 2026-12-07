@@ -7,7 +7,7 @@ public partial class Map : Node3D
     // 32
     public bool CreateMap(int size)
     {
-        float start_time = (float)Time.GetTicksMsec();
+
         string[] pieces = DirAccess.GetFilesAt("res://scenes//PuzzelPieces");
         StandardMaterial3D offWhite = GD.Load<StandardMaterial3D>("res://scenes/objects/OffWhiteYellow.tres");
 
@@ -28,9 +28,7 @@ public partial class Map : Node3D
             }
         }
 
-        float end_time = (float)Time.GetTicksMsec();
 
-        GD.Print($"Building Map Elapse Time: {(end_time - start_time) / 1000}");
         return true;
     }
 
