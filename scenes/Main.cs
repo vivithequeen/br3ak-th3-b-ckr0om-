@@ -29,7 +29,7 @@ public partial class Main : Node3D
     public async void CreateLevel()
     {
         float start_time = (float)Time.GetTicksMsec();
-        map.CreateMap(3);
+        map.CreateMap(5);
         await ToSignal(GetTree().CreateTimer(0.01), SceneTreeTimer.SignalName.Timeout);
         navReg.BakeNavigationMesh();
 

@@ -9,12 +9,16 @@ public partial class Map : Node3D
     {
 
         string[] pieces = DirAccess.GetFilesAt("res://scenes//PuzzelPieces");
-        StandardMaterial3D offWhite = GD.Load<StandardMaterial3D>("res://scenes/objects/OffWhiteYellow.tres");
+        StandardMaterial3D offhite = GD.Load<StandardMaterial3D>("res://scenes/objects/OffWhiteYellow.tres");
 
         for (int i = 0; i < size; i++)
         {
             for (int j = 0; j < size; j++)
             {
+                GD.Print(j, i, size / 2);
+                if(j == size/2 && i == size/2 ){
+                    continue;
+                }
                 string piece = pieces[(int)GD.RandRange(0, pieces.Length - 1)];
                 GD.Print(piece);
                 var p = GD.Load<PackedScene>($"res://scenes//PuzzelPieces//{piece}");
@@ -24,7 +28,7 @@ public partial class Map : Node3D
 
                 var rng = new RandomNumberGenerator();
 
-                a.Initialize(new Vector3(i * 32, 0, j * 32), new Vector3(0, rng.RandiRange(0, 4) * (float)Math.PI / 2, 0), offWhite);
+                a.Initialize(new Vector3(i * 32, 0, j * 32), new Vector3(0, rng.RandiRange(0, 4) * (float)Math.PI / 2, 0));
             }
         }
 

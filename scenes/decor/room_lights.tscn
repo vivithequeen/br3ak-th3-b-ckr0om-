@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dcopuyuvchfb4"]
+
+[ext_resource type="PackedScene" uid="uid://d2dyci4felsvl" path="res://scenes/decor/light.tscn" id="1_w7j08"]
+
+[node name="room_lights" type="CSGCombiner3D" unique_id=188171273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+
+[node name="Light" parent="." unique_id=1184473905 instance=ExtResource("1_w7j08")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+
+[node name="Light2" parent="." unique_id=701382083 instance=ExtResource("1_w7j08")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 3, 0)
+
+[node name="Light3" parent="." unique_id=952147742 instance=ExtResource("1_w7j08")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 3, 0)
+
+[node name="Light4" parent="." unique_id=1969143988 instance=ExtResource("1_w7j08")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 10.25)
+
+[node name="Light5" parent="." unique_id=358588128 instance=ExtResource("1_w7j08")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 3, 10.25)
+
+[node name="Light6" parent="." unique_id=235609084 instance=ExtResource("1_w7j08")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 3, 10.25)
+
+[node name="Light7" parent="." unique_id=370047450 instance=ExtResource("1_w7j08")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -10)
+
+[node name="Light8" parent="." unique_id=536700312 instance=ExtResource("1_w7j08")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 3, -10)
+
+[node name="Light9" parent="." unique_id=423808750 instance=ExtResource("1_w7j08")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 3, -10)

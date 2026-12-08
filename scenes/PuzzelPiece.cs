@@ -3,11 +3,10 @@ using System;
 
 public partial class PuzzelPiece : CsgCombiner3D
 {
-	public void Initialize(Vector3 p, Vector3 rot, StandardMaterial3D mat){
+	public void Initialize(Vector3 p, Vector3 rot){
 
         Position = p;
         Rotation = rot;
-        MaterialOverride = mat;
 	}
 
 }

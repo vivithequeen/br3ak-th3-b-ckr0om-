@@ -2,7 +2,10 @@
 
 [ext_resource type="Script" uid="uid://ft6ys42mtjik" path="res://scenes/PuzzelPiece.cs" id="1_0swhf"]
 [ext_resource type="Material" uid="uid://brpcyq4sdo4sc" path="res://scenes/objects/OffWhiteYellow.tres" id="1_w28wp"]
-[ext_resource type="PackedScene" uid="uid://d2dyci4felsvl" path="res://scenes/decor/light.tscn" id="2_rkfua"]
+[ext_resource type="PackedScene" uid="uid://d0psk4htwkyfc" path="res://scenes/decor/room_items.tscn" id="3_w28wp"]
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_w28wp"]
+size = Vector3(32, 4, 32)
 
 [node name="CSGCombiner3D" type="CSGCombiner3D" unique_id=1609336991]
 material_override = ExtResource("1_w28wp")
@@ -13,155 +16,137 @@ script = ExtResource("1_0swhf")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 1.25, 0)
 use_collision = true
 flip_faces = true
-size = Vector3(10, 3.5, 4)
+size = Vector3(10, 4, 4)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=338974906]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 1.25, -5)
 use_collision = true
 flip_faces = true
-size = Vector3(4, 3.5, 6)
+size = Vector3(4, 4, 6)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D14" type="CSGBox3D" parent="." unique_id=896183006]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 1.25, 7)
 use_collision = true
 flip_faces = true
-size = Vector3(4, 3.5, 10)
+size = Vector3(4, 4, 10)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D16" type="CSGBox3D" parent="." unique_id=378436090]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 1.25, 12)
 use_collision = true
 flip_faces = true
-size = Vector3(4, 3.5, 8)
+size = Vector3(4, 4, 8)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D17" type="CSGBox3D" parent="." unique_id=554519075]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 1.25, 10)
 use_collision = true
 flip_faces = true
-size = Vector3(2, 3.5, 4)
+size = Vector3(2, 4, 4)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D18" type="CSGBox3D" parent="." unique_id=863208723]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.5, 1.25, 10)
 use_collision = true
 flip_faces = true
-size = Vector3(9, 3.5, 4)
+size = Vector3(9, 4, 4)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D19" type="CSGBox3D" parent="." unique_id=1828858739]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 1.25, 14)
 use_collision = true
 flip_faces = true
-size = Vector3(4, 3.5, 4)
+size = Vector3(4, 4, 4)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D20" type="CSGBox3D" parent="." unique_id=209495038]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 1.25, -14)
 use_collision = true
 flip_faces = true
-size = Vector3(14, 3.5, 4)
+size = Vector3(14, 4, 4)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D6" type="CSGBox3D" parent="." unique_id=1672972761]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 1.25, -7)
 use_collision = true
 flip_faces = true
-size = Vector3(4, 3.5, 10)
+size = Vector3(4, 4, 10)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D7" type="CSGBox3D" parent="." unique_id=202252320]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 1.25, 0)
 use_collision = true
 flip_faces = true
-size = Vector3(22, 3.5, 4)
+size = Vector3(22, 4, 4)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D8" type="CSGBox3D" parent="." unique_id=1824370333]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, -12)
 use_collision = true
 flip_faces = true
-size = Vector3(4, 3.5, 8)
+size = Vector3(4, 4, 8)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D9" type="CSGBox3D" parent="." unique_id=1635249054]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 12)
 use_collision = true
 flip_faces = true
-size = Vector3(4, 3.5, 8)
+size = Vector3(4, 4, 8)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D10" type="CSGBox3D" parent="." unique_id=653415983]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 1.25, 6)
 use_collision = true
 flip_faces = true
-size = Vector3(13, 3.5, 4)
+size = Vector3(13, 4, 4)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D21" type="CSGBox3D" parent="." unique_id=1773851975]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1.25, 3)
 use_collision = true
 flip_faces = true
-size = Vector3(8, 3.5, 2)
+size = Vector3(8, 4, 2)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D22" type="CSGBox3D" parent="." unique_id=1938659249]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 1.25, -3)
 use_collision = true
 flip_faces = true
-size = Vector3(5, 3.5, 2)
+size = Vector3(5, 4, 2)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D11" type="CSGBox3D" parent="." unique_id=1858569601]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 1.25, 5)
 use_collision = true
 flip_faces = true
-size = Vector3(4, 3.5, 6)
+size = Vector3(4, 4, 6)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D12" type="CSGBox3D" parent="." unique_id=1029511796]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 1.25, -3)
 use_collision = true
 flip_faces = true
-size = Vector3(4, 3.5, 2)
+size = Vector3(4, 4, 2)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D13" type="CSGBox3D" parent="." unique_id=1168903360]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 1.25, -6)
 use_collision = true
 flip_faces = true
-size = Vector3(13, 3.5, 4)
+size = Vector3(13, 4, 4)
 material = ExtResource("1_w28wp")
 
 [node name="CSGBox3D15" type="CSGBox3D" parent="." unique_id=503542319]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 1.25, -10)
 use_collision = true
 flip_faces = true
-size = Vector3(4, 3.5, 4)
+size = Vector3(4, 4, 4)
 material = ExtResource("1_w28wp")
 
-[node name="Light" parent="." unique_id=1184473905 instance=ExtResource("2_rkfua")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 6)
+[node name="OccluderInstance3D" type="OccluderInstance3D" parent="." unique_id=1381377357]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+occluder = SubResource("BoxOccluder3D_w28wp")
 
-[node name="Light2" parent="." unique_id=1529890319 instance=ExtResource("2_rkfua")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 3, -6)
-
-[node name="Light3" parent="." unique_id=2088653203 instance=ExtResource("2_rkfua")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 3, -14)
-
-[node name="Light4" parent="." unique_id=295066884 instance=ExtResource("2_rkfua")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -14)
-
-[node name="Light5" parent="." unique_id=800842049 instance=ExtResource("2_rkfua")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 3, 0)
-
-[node name="Light6" parent="." unique_id=182037287 instance=ExtResource("2_rkfua")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 3, 10)
-
-[node name="Light7" parent="." unique_id=735503903 instance=ExtResource("2_rkfua")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 3, 10)
-
-[node name="Light8" parent="." unique_id=1646783414 instance=ExtResource("2_rkfua")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 3, 0)
+[node name="room_items" parent="." unique_id=1433243712 instance=ExtResource("3_w28wp")]
