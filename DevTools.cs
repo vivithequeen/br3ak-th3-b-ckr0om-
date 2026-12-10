@@ -24,6 +24,9 @@ public partial class DevTools : Node
         {
             GlobalScenes.Instance.mainScene.EndLevel();
         }
+        if(ImGui.Button("ScreenMessageTest")){
+            GlobalScenes.Instance.mainScene.ShowMessage("hello", 0.5f, 0.001f);
+        }
 
         ImGui.Text($"LevelActive: {GlobalScenes.Instance.mainScene.levelActive} LevelTimer: {GlobalScenes.Instance.mainScene.levelTimer}");
         ImGui.EndMainMenuBar();

@@ -1,20 +1,24 @@
 [gd_scene format=3 uid="uid://d2dyci4felsvl"]
 
+[ext_resource type="Script" uid="uid://dg3x0ply4d1hg" path="res://scenes/decor/Light.cs" id="1_6x5vt"]
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_eosbp"]
 emission_enabled = true
 emission = Color(1, 1, 1, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_7xg5k"]
-material = SubResource("StandardMaterial3D_eosbp")
 size = Vector3(1.25, 0.5, 1.25)
 
 [node name="CSGBox3D" type="CSGBox3D" unique_id=1597845855]
+layers = 0
 size = Vector3(1.25, 0.5, 1.25)
+script = ExtResource("1_6x5vt")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=222417482]
+material_override = SubResource("StandardMaterial3D_eosbp")
 mesh = SubResource("BoxMesh_7xg5k")
 
 [node name="AreaLight3D" type="AreaLight3D" parent="." unique_id=1406930269]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.375, 0)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, -0.375, 0)
 area_range = 10.0
 area_size = Vector2(1.2539628, 0.28555584)

@@ -7,6 +7,10 @@
 font = ExtResource("2_oaw30")
 font_size = 60
 
+[sub_resource type="LabelSettings" id="LabelSettings_f44i8"]
+font = ExtResource("2_oaw30")
+font_size = 80
+
 [node name="GameUI" type="CanvasLayer" unique_id=447649981]
 script = ExtResource("1_ue6oa")
 
@@ -17,3 +21,11 @@ offset_right = 125.0
 offset_bottom = 81.0
 text = "90:00"
 label_settings = SubResource("LabelSettings_7xg5k")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2044216896]
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="Label" type="Label" parent="CenterContainer" unique_id=1187800599]
+layout_mode = 2
+label_settings = SubResource("LabelSettings_f44i8")
