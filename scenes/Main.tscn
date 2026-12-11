@@ -5,8 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://b6bhtbhqoc8tl" path="res://scenes/Map.tscn" id="2_vcsgt"]
 [ext_resource type="PackedScene" uid="uid://d2dyci4felsvl" path="res://scenes/decor/light.tscn" id="3_c01mt"]
 [ext_resource type="PackedScene" uid="uid://cljp2saukupms" path="res://scenes/objects/backrooms_door.tscn" id="4_nxtc6"]
-[ext_resource type="PackedScene" uid="uid://ckw5su3g07tkl" path="res://scenes/PuzzelPieces/puzzel_1.tscn" id="5_nxtc6"]
 [ext_resource type="PackedScene" uid="uid://cj1tng35dd4op" path="res://scenes/entities/base_entity.tscn" id="6_c01mt"]
+[ext_resource type="Script" uid="uid://3ka3dhcl0igs" path="res://assets/shader/dither_palette_generator.gd" id="8_q8u5g"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_88rkb"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -63,8 +63,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -62)
 material_override = SubResource("StandardMaterial3D_c01mt")
 material_overlay = SubResource("StandardMaterial3D_c01mt")
 
-[node name="CSGCombiner3D" parent="NavigationRegion3D/CSGCombiner3D/Map" unique_id=1609336991 instance=ExtResource("5_nxtc6")]
-
 [node name="CSGBox3D4" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=993215247]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 1.25, 2)
 use_collision = true
@@ -98,4 +96,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 3, 2)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12, 0)
 
 [node name="BaseEntity" parent="." unique_id=875248452 instance=ExtResource("6_c01mt")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -76.345, 97, -60)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.654999, 97, 0)
+
+[node name="Node" type="Node" parent="." unique_id=1787103111]
+script = ExtResource("8_q8u5g")

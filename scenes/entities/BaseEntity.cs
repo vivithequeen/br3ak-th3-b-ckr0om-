@@ -7,6 +7,8 @@ public partial class BaseEntity : CharacterBody3D
     private float _movementSpeed = 6.0f;
     private Vector3 _movementTargetPosition = new Vector3(-3.0f, 0.0f, 2.0f);
 
+    public float Health = 100;
+
     public Vector3 MovementTarget
     {
         get { return _navigationAgent.TargetPosition; }

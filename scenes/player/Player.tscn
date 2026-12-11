@@ -1,14 +1,40 @@
 [gd_scene format=3 uid="uid://dwcfer8egyhts"]
 
 [ext_resource type="Script" uid="uid://okallf3l06uu" path="res://scenes/player/Player.cs" id="1_wr5hl"]
+[ext_resource type="PackedScene" uid="uid://ii1sphvlo4pa" path="res://scenes/player/weapons/gun_view.tscn" id="2_4kuee"]
+[ext_resource type="Shader" uid="uid://c62os36lyd50b" path="res://assets/shader/2dOutline.gdshader" id="2_524rm"]
 [ext_resource type="PackedScene" uid="uid://dxrsw82c3mv4k" path="res://game_ui.tscn" id="2_gfjak"]
+[ext_resource type="Texture2D" uid="uid://da6ts6cgn0f18" path="res://assets/shader/bayer8tile4.png" id="3_c3xxp"]
+[ext_resource type="Texture2D" uid="uid://hb4pdjijdxe" path="res://assets/textures/pallete2.png" id="4_npwbq"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7xg5k"]
 
-[node name="Player" type="CharacterBody3D" unique_id=350627924]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4kuee"]
+shader = ExtResource("2_524rm")
+shader_parameter/palette_tex = ExtResource("4_npwbq")
+shader_parameter/dither_tex = ExtResource("3_c3xxp")
+shader_parameter/color_count = 16
+shader_parameter/match_by_brightness = true
+shader_parameter/brightness = 0.09000002802499996
+shader_parameter/contrast = 0.986000046835
+shader_parameter/dither_strength = 0.4550000216125
+shader_parameter/dither_scale = 1
+shader_parameter/pixel_size = 2
+shader_parameter/effect_mix = 1.0
+shader_parameter/outline_color = Color(1, 1, 1, 1)
+shader_parameter/width = 4.00000019
+shader_parameter/pattern = 1
+shader_parameter/inside = false
+shader_parameter/add_margins = false
+
+[node name="Player" type="CharacterBody3D" unique_id=350627924 node_paths=PackedStringArray("EquipedWeapon", "GunRaycast", "GunCamera", "_GunView")]
 collision_layer = 257
 collision_mask = 257
 script = ExtResource("1_wr5hl")
+EquipedWeapon = NodePath("Head/Camera3D/SubViewportContainer/SubViewport/GunView/revolver")
+GunRaycast = NodePath("Head/Camera3D/GunRaycast")
+GunCamera = NodePath("Head/Camera3D/SubViewportContainer/SubViewport/GunView/Camera3D")
+_GunView = NodePath("Head/Camera3D/SubViewportContainer/SubViewport/GunView")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=460160851]
 shape = SubResource("CapsuleShape3D_7xg5k")
@@ -18,4 +44,29 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
 [node name="Camera3D" type="Camera3D" parent="Head" unique_id=312159232]
 
+[node name="SubViewportContainer" type="SubViewportContainer" parent="Head/Camera3D" unique_id=1633714922]
+material = SubResource("ShaderMaterial_4kuee")
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+
+[node name="SubViewport" type="SubViewport" parent="Head/Camera3D/SubViewportContainer" unique_id=727827371]
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(1152, 648)
+render_target_update_mode = 4
+
+[node name="GunView" parent="Head/Camera3D/SubViewportContainer/SubViewport" unique_id=499316161 instance=ExtResource("2_4kuee")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="revolver" parent="Head/Camera3D/SubViewportContainer/SubViewport/GunView" index="0" unique_id=1818318258 node_paths=PackedStringArray("MuzzelFlashParticles")]
+MuzzelFlashParticles = []
+
+[node name="GunRaycast" type="RayCast3D" parent="Head/Camera3D" unique_id=73652937]
+target_position = Vector3(0, 0, -7)
+
 [node name="GameUI" parent="." unique_id=447649981 instance=ExtResource("2_gfjak")]
+
+[editable path="Head/Camera3D/SubViewportContainer/SubViewport/GunView"]
+[editable path="Head/Camera3D/SubViewportContainer/SubViewport/GunView/revolver"]
+[editable path="Head/Camera3D/SubViewportContainer/SubViewport/GunView/revolver/r8"]

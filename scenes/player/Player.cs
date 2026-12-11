@@ -40,7 +40,12 @@ public partial class Player : CharacterBody3D
 
     private bool _detachGliding = false;            // true from a fast bhop launch until you next touch ground: air friction stays off so the momentum carries
 
+    [Export]//temporary
+    private Gun EquipedWeapon;
 
+    [Export] RayCast3D GunRaycast;
+    [Export] Camera3D GunCamera;
+    [Export] Node3D _GunView;
     private bool paused = false;
     // ok like wishspeed and stuff thats how it works yay!
     enum PlayerStates
@@ -57,6 +62,7 @@ public partial class Player : CharacterBody3D
     {
         _head = GetNode<Node3D>("Head");
         _camera = GetNode<Camera3D>("Head/Camera3D");
+
         _headBasePos = _head.Position;
         _smoothedBobPos = _headBasePos;
         Input.MouseMode = Input.MouseModeEnum.Captured;
@@ -66,9 +72,13 @@ public partial class Player : CharacterBody3D
 
 
 
+
     }
     public override void _PhysicsProcess(double delta)
     {
+
+        GunCamera.Fov = _camera.Fov;
+        _GunView.Transform = _camera.Transform;
         Vector3 velocity = Velocity;
 
         // Add the gravity.
@@ -144,7 +154,16 @@ public partial class Player : CharacterBody3D
             float impact = Mathf.Min(-preImpactY, DipImpactMax);
             _landingDipVelocity -= impact * impact * DipImpactScale;
         }
-
+        if(Input.IsActionJustPressed("fire")){
+            if(GunRaycast.IsColliding()){
+                if(GunRaycast.GetCollider() is BaseEntity){
+                    BaseEntity ent = (BaseEntity)GunRaycast.GetCollider();
+                    ent.Health -= EquipedWeapon.BulletDamage;
+                    GD.Print($"{ent}'s health: {ent.Health}");
+                }
+            }
+            EquipedWeapon.FireWeapon();
+        }
 
 
     }
