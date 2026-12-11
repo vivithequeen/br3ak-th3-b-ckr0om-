@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://ii1sphvlo4pa"]
+
+[ext_resource type="PackedScene" uid="uid://c0buiah1wn1oc" path="res://scenes/player/weapons/revolver.tscn" id="1_7nnig"]
+
+[node name="GunView" type="Node3D" unique_id=499316161]
+
+[node name="revolver" parent="." unique_id=1818318258 instance=ExtResource("1_7nnig")]
+transform = Transform3D(-8.742278e-09, 0, -0.2, 0, 0.2, 0, 0.2, 0, -8.742278e-09, 0.375, -0.375, -0.625)
+
+[node name="Cube" parent="revolver/r8" parent_id_path=PackedInt32Array(1818318258, 12618300) index="0" unique_id=706051560]
+layers = 16
+
+[node name="Cube_002" parent="revolver/r8" parent_id_path=PackedInt32Array(1818318258, 12618300) index="2" unique_id=1400587331]
+layers = 16
+
+[node name="Cube_003" parent="revolver/r8" parent_id_path=PackedInt32Array(1818318258, 12618300) index="3" unique_id=1035149877]
+layers = 16
+
+[node name="Cube_004" parent="revolver/r8" parent_id_path=PackedInt32Array(1818318258, 12618300) index="4" unique_id=184871294]
+layers = 16
+
+[node name="Cube_005" parent="revolver/r8" parent_id_path=PackedInt32Array(1818318258, 12618300) index="5" unique_id=1220449785]
+layers = 16
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=554367873]
+cull_mask = 16
+
+[editable path="revolver"]
+[editable path="revolver/r8"]

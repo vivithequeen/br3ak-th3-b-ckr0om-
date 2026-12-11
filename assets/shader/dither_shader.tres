@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dvcapuyxmolj"]
+
+[ext_resource type="Shader" uid="uid://c4ne2ctudxfk6" path="res://assets/shader/color_dither_3d.gdshader" id="1_hd2uo"]
+[ext_resource type="Texture2D" uid="uid://rtg34b5gcfbu" path="res://my_dither_palette.png" id="2_yuj25"]
+[ext_resource type="Texture2D" uid="uid://cmgly1gqm7l1" path="res://assets/models/Material_Base_color.png" id="3_kgx7u"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_hd2uo")
+shader_parameter/dither_pixel_size = 4.0
+shader_parameter/dither_pixel_offset = Vector2(0, 0)
+shader_parameter/albedo = Color(1, 1, 1, 1)
+shader_parameter/albedo_strength = 1.0
+shader_parameter/dither_palette = ExtResource("2_yuj25")
+shader_parameter/texture_albedo = ExtResource("3_kgx7u")

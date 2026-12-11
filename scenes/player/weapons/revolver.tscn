@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://c0buiah1wn1oc"]
+
+[ext_resource type="PackedScene" uid="uid://jlg5yfphtre2" path="res://assets/models/r8.fbx" id="1_ogbyn"]
+[ext_resource type="Script" uid="uid://cbnmof3w0qwu3" path="res://scenes/player/weapons/Revolver.cs" id="1_y10lt"]
+[ext_resource type="Texture2D" uid="uid://cmgly1gqm7l1" path="res://assets/models/Material_Base_color.png" id="2_y10lt"]
+[ext_resource type="Texture2D" uid="uid://ctqtg11tt2iwu" path="res://assets/textures/muzzelflash.png" id="4_pj7ch"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vvak7"]
+albedo_texture = ExtResource("2_y10lt")
+texture_filter = 2
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pj7ch"]
+atlas = ExtResource("4_pj7ch")
+region = Rect2(0, 0, 61, 98)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_usfcr"]
+atlas = ExtResource("4_pj7ch")
+region = Rect2(61, 0, 61, 98)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_315qr"]
+atlas = ExtResource("4_pj7ch")
+region = Rect2(122, 0, 61, 98)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1fnqn"]
+atlas = ExtResource("4_pj7ch")
+region = Rect2(183, 0, 61, 98)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cifp0"]
+atlas = ExtResource("4_pj7ch")
+region = Rect2(244, 0, 61, 98)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0vaw7"]
+atlas = ExtResource("4_pj7ch")
+region = Rect2(305, 0, 61, 98)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0u20w"]
+atlas = ExtResource("4_pj7ch")
+region = Rect2(366, 0, 61, 98)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7xg5k"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pj7ch")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_usfcr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_315qr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1fnqn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cifp0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0vaw7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0u20w")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": 0,
+"name": &"flash",
+"speed": 5.0
+}]
+
+[node name="revolver" type="Node3D" unique_id=1818318258 node_paths=PackedStringArray("MuzzelFlash", "MuzzelFlashParticles")]
+script = ExtResource("1_y10lt")
+MuzzelFlash = NodePath("AnimatedSprite3D")
+MuzzelFlashParticles = [NodePath("AnimatedSprite3D"), NodePath("AnimatedSprite3D2"), NodePath("AnimatedSprite3D3")]
+
+[node name="r8" parent="." unique_id=12618300 instance=ExtResource("1_ogbyn")]
+
+[node name="Cube" parent="r8" index="0" unique_id=706051560]
+layers = 16
+material_override = SubResource("StandardMaterial3D_vvak7")
+
+[node name="Cube_002" parent="r8" index="2" unique_id=1400587331]
+layers = 16
+material_override = SubResource("StandardMaterial3D_vvak7")
+
+[node name="Cube_003" parent="r8" index="3" unique_id=1035149877]
+layers = 16
+material_override = SubResource("StandardMaterial3D_vvak7")
+
+[node name="Cube_004" parent="r8" index="4" unique_id=184871294]
+layers = 16
+material_override = SubResource("StandardMaterial3D_vvak7")
+
+[node name="Cube_005" parent="r8" index="5" unique_id=1220449785]
+layers = 16
+material_override = SubResource("StandardMaterial3D_vvak7")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="." unique_id=1758595523]
+transform = Transform3D(-3.7855173e-08, -0.8660254, 0.5, 1, -4.371139e-08, 0, 2.1855694e-08, 0.5, 0.8660254, -4, 1, 1)
+visible = false
+layers = 16
+pixel_size = 0.04
+texture_filter = 2
+sprite_frames = SubResource("SpriteFrames_7xg5k")
+speed_scale = 6.0
+
+[node name="AnimatedSprite3D2" type="AnimatedSprite3D" parent="." unique_id=1550554069]
+transform = Transform3D(-3.7855173e-08, -0.8660254, -0.5, 1, -4.371139e-08, 0, -2.1855698e-08, -0.5, 0.8660254, -4.125, 1, -1)
+visible = false
+layers = 16
+pixel_size = 0.04
+texture_filter = 2
+sprite_frames = SubResource("SpriteFrames_7xg5k")
+speed_scale = 3.0
+
+[node name="AnimatedSprite3D3" type="AnimatedSprite3D" parent="." unique_id=1105223880]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, -3.5527137e-15, 0, 1, -6, 1, 0)
+layers = 16
+pixel_size = 0.08
+texture_filter = 2
+sprite_frames = SubResource("SpriteFrames_7xg5k")
+animation = &"flash"
+frame = 7
+frame_progress = 1.0
+speed_scale = 6.0
+
+[editable path="r8"]

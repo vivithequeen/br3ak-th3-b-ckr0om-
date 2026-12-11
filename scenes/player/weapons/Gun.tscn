@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://hjvoiow6ye7o"]
+
+[ext_resource type="Script" uid="uid://cnsn873l76ch8" path="res://scenes/player/weapons/Gun.cs" id="1_hb158"]
+
+[node name="Gun" type="Node3D" unique_id=2042234400]
+script = ExtResource("1_hb158")
